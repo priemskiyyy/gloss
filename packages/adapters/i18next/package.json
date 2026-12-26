@@ -1,0 +1,54 @@
+{
+  "name": "@priemskiyyy/gloss-i18next",
+  "version": "0.1.0",
+  "description": "i18next adapter for Gloss: texts as i18next writes them, and the catalogs that you have.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/priemskiyyy/gloss.git",
+    "directory": "packages/adapters/i18next"
+  },
+  "bugs": {
+    "url": "https://github.com/priemskiyyy/gloss/issues"
+  },
+  "homepage": "https://github.com/priemskiyyy/gloss",
+  "publishConfig": {
+    "access": "public"
+  },
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsdown",
+    "lint:typescript": "tsc --noEmit && ../../../tools/typescript-7/node_modules/.bin/tsc --noEmit && ../../../tools/typescript-7/node_modules/.bin/tsc --noEmit --exactOptionalPropertyTypes false"
+  },
+  "peerDependencies": {
+    "@priemskiyyy/gloss": ">=0.1.0 <0.2",
+    "i18next": ">=27.2.16 <28"
+  },
+  "devDependencies": {
+    "@priemskiyyy/gloss": "workspace:*",
+    "i18next": "27.2.16"
+  },
+  "keywords": [
+    "translations",
+    "i18n",
+    "i18next",
+    "typescript",
+    "gloss",
+    "adapter"
+  ]
+}
