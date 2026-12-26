@@ -1,0 +1,57 @@
+{
+  "name": "@priemskiyyy/gloss-lingui",
+  "version": "0.1.0",
+  "description": "Lingui adapter for Gloss: texts as ICU writes them, with Lingui's parser and plural rules.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/priemskiyyy/gloss.git",
+    "directory": "packages/adapters/lingui"
+  },
+  "bugs": {
+    "url": "https://github.com/priemskiyyy/gloss/issues"
+  },
+  "homepage": "https://github.com/priemskiyyy/gloss",
+  "publishConfig": {
+    "access": "public"
+  },
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsdown",
+    "lint:typescript": "tsc --noEmit && ../../../tools/typescript-7/node_modules/.bin/tsc --noEmit && ../../../tools/typescript-7/node_modules/.bin/tsc --noEmit --exactOptionalPropertyTypes false"
+  },
+  "peerDependencies": {
+    "@lingui/core": ">=6.13.0 <7",
+    "@lingui/message-utils": ">=6.13.0 <7",
+    "@priemskiyyy/gloss": ">=0.1.0 <0.2"
+  },
+  "devDependencies": {
+    "@lingui/core": "6.13.0",
+    "@lingui/message-utils": "6.13.0",
+    "@priemskiyyy/gloss": "workspace:*"
+  },
+  "keywords": [
+    "translations",
+    "i18n",
+    "lingui",
+    "icu",
+    "typescript",
+    "gloss",
+    "adapter"
+  ]
+}
