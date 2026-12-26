@@ -1,0 +1,29 @@
+name: Bug report
+description: Gloss shows something wrong, or does something wrong.
+labels: [bug]
+body:
+  - type: textarea
+    id: behavior
+    attributes:
+      label: What happened?
+      description: The text in your code, its translation, the values, what was shown, and what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: What does onError say?
+      description: The code, the language and the text of the `GlossError`. It holds no values, so nothing personal.
+      render: text
+  - type: textarea
+    id: environment
+    attributes:
+      label: Where?
+      description: The adapter, the versions of Gloss, of Lingui or i18next, of React, and of the browser, of Node or of the phone. Say whether it was a real device.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: How can we see it?
+      description: The steps, or a small repository.
