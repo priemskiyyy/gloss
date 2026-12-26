@@ -1,0 +1,24 @@
+{
+  "name": "gloss-hermes-tests",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint:typescript": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@formatjs/intl-listformat": "9.1.4",
+    "@formatjs/intl-locale": "5.6.1",
+    "@formatjs/intl-numberformat": "11.0.0",
+    "@formatjs/intl-pluralrules": "8.0.0",
+    "@formatjs/intl-relativetimeformat": "13.0.7",
+    "@priemskiyyy/gloss": "workspace:*",
+    "@priemskiyyy/gloss-i18next": "workspace:*",
+    "@priemskiyyy/gloss-lingui": "workspace:*"
+  },
+  "devDependencies": {
+    "@babel/core": "7.29.21",
+    "@react-native/babel-preset": "0.88.2",
+    "rolldown": "1.5.1"
+  }
+}
