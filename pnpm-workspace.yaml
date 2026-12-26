@@ -1,0 +1,20 @@
+packages:
+  - packages/*
+  - packages/adapters/*
+  - tools/*
+  - tests/*
+  - examples/*
+
+# A release younger than a day is not installed, so a compromised publish has
+# time to be caught before it reaches this workspace.
+minimumReleaseAge: 1440
+
+# pnpm changes this one when CI is set, and then installs again in the middle of a check.
+enableGlobalVirtualStore: false
+
+allowBuilds:
+  esbuild: true
+
+# Known holes in what the tools bring along.
+overrides:
+  vitepress>vite: 6.4.6
