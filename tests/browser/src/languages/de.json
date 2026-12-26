@@ -1,0 +1,7 @@
+{
+  "Hello {name}": "Hallo {name}",
+  "Read the <link>terms</link>": "Lies die <link>Bedingungen</link>",
+  "{count, plural, one {# day} other {# days}}": "{count, plural, one {# Tag} other {# Tage}}",
+  "Settings": "Einstellungen",
+  "Since {at}": "Seit {at}"
+}

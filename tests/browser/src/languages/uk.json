@@ -1,0 +1,7 @@
+{
+  "Hello {name}": "Привіт {name}",
+  "Read the <link>terms</link>": "Прочитайте <link>умови</link>",
+  "{count, plural, one {# day} other {# days}}": "{count, plural, one {# день} few {# дні} many {# днів} other {# дня}}",
+  "Settings": "Налаштування",
+  "Since {at}": "З {at}"
+}

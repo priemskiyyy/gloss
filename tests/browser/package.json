@@ -1,0 +1,15 @@
+{
+  "name": "gloss-browser-tests",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint:typescript": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@priemskiyyy/gloss": "workspace:*",
+    "@priemskiyyy/gloss-lingui": "workspace:*",
+    "@priemskiyyy/gloss-react": "workspace:*",
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  }
+}

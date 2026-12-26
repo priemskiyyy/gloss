@@ -1,0 +1,7 @@
+{
+  "Hello {name}": "مرحبا {name}",
+  "Read the <link>terms</link>": "اقرأ <link>الشروط</link>",
+  "{count, plural, one {# day} other {# days}}": "{count, plural, zero {# يوم} one {# يوم} two {# يومان} few {# أيام} many {# يومًا} other {# يوم}}",
+  "Settings": "الإعدادات",
+  "Since {at}": "منذ {at}"
+}
