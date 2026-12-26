@@ -1,0 +1,65 @@
+{
+  "name": "@priemskiyyy/gloss-cli",
+  "version": "0.1.0",
+  "description": "The gloss command: extract reads the texts out of your code, check says every translation aloud, and translate asks your model for what is missing.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/priemskiyyy/gloss.git",
+    "directory": "packages/cli"
+  },
+  "bugs": {
+    "url": "https://github.com/priemskiyyy/gloss/issues"
+  },
+  "homepage": "https://github.com/priemskiyyy/gloss",
+  "publishConfig": {
+    "access": "public"
+  },
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "gloss": "./dist/gloss.js"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "build": "tsdown",
+    "lint:typescript": "tsc --noEmit && ../../tools/typescript-7/node_modules/.bin/tsc --noEmit && ../../tools/typescript-7/node_modules/.bin/tsc --noEmit --exactOptionalPropertyTypes false"
+  },
+  "dependencies": {
+    "@messageformat/parser": "^5.2.0",
+    "ts-pattern": "^5.9.2",
+    "typescript": "6.0.3"
+  },
+  "peerDependencies": {
+    "@priemskiyyy/gloss": ">=0.1.0 <0.2"
+  },
+  "devDependencies": {
+    "@priemskiyyy/gloss": "workspace:*",
+    "@priemskiyyy/gloss-lingui": "workspace:*",
+    "@priemskiyyy/gloss-i18next": "workspace:*"
+  },
+  "keywords": [
+    "translations",
+    "i18n",
+    "cli",
+    "extract",
+    "typescript",
+    "gloss"
+  ]
+}
