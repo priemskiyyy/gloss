@@ -1,0 +1,57 @@
+{
+  "name": "@priemskiyyy/gloss-react",
+  "version": "0.1.0",
+  "description": "React hooks for Gloss: the words, and the language for the settings, on the web, on phones and on a server.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/priemskiyyy/gloss.git",
+    "directory": "packages/react"
+  },
+  "bugs": {
+    "url": "https://github.com/priemskiyyy/gloss/issues"
+  },
+  "homepage": "https://github.com/priemskiyyy/gloss",
+  "publishConfig": {
+    "access": "public"
+  },
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsdown",
+    "lint:typescript": "tsc --noEmit && ../../tools/typescript-7/node_modules/.bin/tsc --noEmit && ../../tools/typescript-7/node_modules/.bin/tsc --noEmit --exactOptionalPropertyTypes false"
+  },
+  "peerDependencies": {
+    "@priemskiyyy/gloss": ">=0.1.0 <0.2",
+    "react": ">=19.2.0 <20"
+  },
+  "devDependencies": {
+    "@priemskiyyy/gloss": "workspace:*",
+    "@priemskiyyy/gloss-lingui": "workspace:*",
+    "@priemskiyyy/gloss-i18next": "workspace:*",
+    "react": "19.3.0"
+  },
+  "keywords": [
+    "translations",
+    "i18n",
+    "react",
+    "react-native",
+    "hooks",
+    "typescript",
+    "gloss"
+  ]
+}
