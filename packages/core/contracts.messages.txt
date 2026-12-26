@@ -1,0 +1,144 @@
+src/contracts/gloss.contracts.ts
+  it is there only after a failure
+    TS2339 Property 'error' does not exist on type 'Switched'.
+      Property 'error' does not exist on type '{ status: "done"; }'.
+  no such language
+    TS2345 Argument of type '"fr"' is not assignable to parameter of type '"de" | "en" | "pt-BR" | "uk"'.
+  no such language
+    TS2345 Argument of type '"fr"' is not assignable to parameter of type '"de" | "en" | "pt-BR" | "uk"'.
+  nobody passes a language around
+    TS2345 Argument of type '"Open"' is not assignable to parameter of type '"Open" & Hint<"This text has no value and no tag. Leave the values out">'.
+      Type 'string' is not assignable to type 'Hint<"This text has no value and no tag. Leave the values out">'.
+  a number is no text
+    TS2322 Type 'number' is not assignable to type 'string'.
+  counting takes a number
+    TS2322 Type 'string' is not assignable to type 'number'.
+src/contracts/syntaxes.contracts.ts
+  i18next has two braces
+    TS2345 Argument of type '"Hello {name}"' is not assignable to parameter of type '"Hello {name}" & Hint<"i18next writes a value with two braces: {{name}}">'.
+      Type 'string' is not assignable to type 'Hint<"i18next writes a value with two braces: {{name}}">'.
+  the value is forgotten
+    TS2345 Argument of type '"Hello {{name}}"' is not assignable to parameter of type '"Hello {{name}}" & Hint<"This text needs {name}. Pass it with the values, after the text">'.
+      Type 'string' is not assignable to type 'Hint<"This text needs {name}. Pass it with the values, after the text">'.
+  count chooses the form
+    TS2322 Type 'string' is not assignable to type 'number'.
+  a list is several texts
+    TS2322 Type 'string' is not assignable to type 'string[]'.
+  it is never closed
+    TS2345 Argument of type '"Hello {{name"' is not assignable to parameter of type '"Hello {{name" & Hint<"A {{ is never closed">'.
+      Type 'string' is not assignable to type 'Hint<"A {{ is never closed">'.
+  another text is asked for in the files, as nobody finds it from here
+    TS2345 Argument of type '"Read $t(Terms)"' is not assignable to parameter of type '"Read $t(Terms)" & Hint<"$t( belongs into the files of your languages. Write the words out here">'.
+      Type 'string' is not assignable to type 'Hint<"$t( belongs into the files of your languages. Write the words out here">'.
+  it closes nothing
+    TS2345 Argument of type '"Hello name}}"' is not assignable to parameter of type '"Hello name}}" & Hint<"A }} closes nothing">'.
+      Type 'string' is not assignable to type 'Hint<"A }} closes nothing">'.
+  with keys, the key comes first
+    TS2345 Argument of type '{ name: string; }' is not assignable to parameter of type 'string & Hint<"Write the text itself here. Nobody can translate one that is put together while the app runs">'.
+      Type '{ name: string; }' is not assignable to type 'string'.
+  with keys, the text is needed too
+    TS2554 Expected 2-3 arguments, but got 1.
+  a key that is put together cannot be found
+    TS2345 Argument of type 'string' is not assignable to parameter of type 'string & Hint<"Write it out here, or gloss extract does not find it">'.
+      Type 'string' is not assignable to type 'Hint<"Write it out here, or gloss extract does not find it">'.
+  its tags give elements, and a string is expected
+    TS2375 Type 'TranslateText<"icu", Node>' is not assignable to type 'TranslateText<"icu", string>' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+      Type 'undefined' is not assignable to type 'string'.
+  its texts are written another way
+    TS2375 Type 'TranslateText<"i18next", string>' is not assignable to type 'TranslateText<"icu", string>' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+      Type '"i18next"' is not assignable to type '"icu"'.
+  it takes a key first
+    TS2375 Type 'TranslateKey<"icu", string>' is not assignable to type 'TranslateText<"icu", string>' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+      Property 'as' is missing in type 'TranslateKey<"icu", string>' but required in type '{ <const Text extends str ...  Literal<Meaning>, text: Text & WithValues<"icu", Text>, values: Needs<"icu", Text, string>): Said<Text, string>; }; }'.
+  nobody knows whether a value has one brace or two
+    TS2345 Argument of type '"Hello {name}"' is not assignable to parameter of type '"Hello {name}" & Hint<"Nobody knows  ... . Write next to your Gloss: declare module '@priemskiyyy/gloss-react' { interface Register { gloss: typeof gloss } }">'.
+      Type 'string' is not assignable to type 'Hint<"Nobody knows how your texts are written. Write next to your Gloss: declare module '@priemskiyyy/gloss-react' { interface Register { gloss: typeof gloss } }">'.
+src/contracts/texts.contracts.ts
+  the value is forgotten
+    TS2345 Argument of type '"Hello {name}"' is not assignable to parameter of type '"Hello {name}" & Hint<"This text needs {name}. Pass it with the values, after the text">'.
+      Type 'string' is not assignable to type 'Hint<"This text needs {name}. Pass it with the values, after the text">'.
+  two are forgotten
+    TS2345 Argument of type '"Hello {name}, <b>welcome</b>"' is not assignable to parameter of type '"Hello {name}, <b>we ... eds <b>. Pass it with the values, after the text" | "This text needs {name}. Pass it with the values, after the text">'.
+      Type 'string' is not assignable to type 'Hint<"This text needs <b>. Pass it with the values, after the text" | "This text needs {name}. Pass it with the values, after the text">'.
+  one of two is forgotten
+    TS2345 Argument of type '{ name: string; }' is not assignable to parameter of type '{ name: string | number; count: number; }'.
+      Property 'count' is missing in type '{ name: string; }' but required in type '{ name: string | number; count: number; }'.
+  it is misspelt
+    TS2561 Object literal may only specify known properties, but 'nam' does not exist in type '{ name: string | number; }'. Did you mean to write 'name'?
+  nothing is no value
+    TS2322 Type 'undefined' is not assignable to type 'string | number'.
+  neither is null
+    TS2322 Type 'null' is not assignable to type 'string | number'.
+  an object would show as [object Object]
+    TS2322 Type '{ first: string; }' is not assignable to type 'string | number'.
+  there is nothing to fill in
+    TS2345 Argument of type '"Open"' is not assignable to parameter of type '"Open" & Hint<"This text has no value and no tag. Leave the values out">'.
+      Type 'string' is not assignable to type 'Hint<"This text has no value and no tag. Leave the values out">'.
+  nor to fill with nothing
+    TS2345 Argument of type '"Open"' is not assignable to parameter of type '"Open" & Hint<"This text has no value and no tag. Leave the values out">'.
+      Type 'string' is not assignable to type 'Hint<"This text has no value and no tag. Leave the values out">'.
+  counting takes a number
+    TS2322 Type 'string' is not assignable to type 'number'.
+  a date is no text
+    TS2322 Type 'string' is not assignable to type 'number | Date'.
+  a tag is a function
+    TS2322 Type 'number' is not assignable to type '(words: string) => string'.
+  it gives a string outside of React
+    TS2322 Type 'number' is not assignable to type 'string'.
+  a text that is put together cannot be found
+    TS2345 Argument of type 'string' is not assignable to parameter of type 'string & Hint<"Write the text itself here. Nobody can translate one that is put together while the app runs">'.
+      Type 'string' is not assignable to type 'Hint<"Write the text itself here. Nobody can translate one that is put together while the app runs">'.
+  this one is put together too
+    TS2345 Argument of type 'string' is not assignable to parameter of type '`Hello ${string}` & Hint<"Write the text itself here. Nobody can translate one that is put together while the app runs">'.
+      Type 'string' is not assignable to type '`Hello ${string}`'.
+  nothing to translate
+    TS2345 Argument of type '""' is not assignable to parameter of type '"" & Hint<"An empty text says nothing">'.
+      Type 'string' is not assignable to type 'Hint<"An empty text says nothing">'.
+  the brace stays open
+    TS2345 Argument of type '"Hello {name"' is not assignable to parameter of type '"Hello {name" & Hint<"A { is never closed">'.
+      Type 'string' is not assignable to type 'Hint<"A { is never closed">'.
+  the brace closes nothing
+    TS2345 Argument of type '"Hello name}"' is not assignable to parameter of type '"Hello name}" & Hint<"A } closes nothing. Write '}' to show one">'.
+      Type 'string' is not assignable to type 'Hint<"A } closes nothing. Write '}' to show one">'.
+  in a plural this shows the braces, and nobody can read it elsewhere
+    TS2345 Argument of type '"Order '#{name}'"' is not assignable to parameter of type '"Order '#{name}'" & Hint<"'# begins a quote in a plural, and nowhere else. Write '' where you want to show an apostrophe">'.
+      Type 'string' is not assignable to type 'Hint<"'# begins a quote in a plural, and nowhere else. Write '' where you want to show an apostrophe">'.
+  this is no name
+    TS2345 Argument of type '"Hello {your name}"' is not assignable to parameter of type '"Hello {your name}" & Hint<"\"your name\" is no name for a value. Write '{' to show a brace">'.
+      Type 'string' is not assignable to type 'Hint<"\"your name\" is no name for a value. Write '{' to show a brace">'.
+  every other number would show nothing
+    TS2345 Argument of type '"{count, plural, one {# day}}"' is not assignable to parameter of type '"{count, plural, one {# day}}" & Hint<"{count, plural} has no form other">'.
+      Type 'string' is not assignable to type 'Hint<"{count, plural} has no form other">'.
+  every other word would show nothing
+    TS2345 Argument of type '"{role, select, OWNER {Owner}}"' is not assignable to parameter of type '"{role, select, OWNER {Owner}}" & Hint<"{role, select} has no form other">'.
+      Type 'string' is not assignable to type 'Hint<"{role, select} has no form other">'.
+  a form that does not exist
+    TS2345 Argument of type '"{count, plural, one {# day} others {x} other {# days}}"' is not assignable to parameter of  ... other {# days}}" & Hint<"\"others\" is no form of {count, plural}. There are zero, one, two, few, many, other and =1">'.
+      Type 'string' is not assignable to type 'Hint<"\"others\" is no form of {count, plural}. There are zero, one, two, few, many, other and =1">'.
+  a choice without anything to choose
+    TS2345 Argument of type '"{count, plural}"' is not assignable to parameter of type '"{count, plural}" & Hint<"{count, plural} has no forms">'.
+      Type 'string' is not assignable to type 'Hint<"{count, plural} has no forms">'.
+  there is no such kind
+    TS2345 Argument of type '"{count, spellout}"' is not assignable to parameter of type '"{count, spellout}" & Hint<"\"spellout\" is no kind of a value. There are plural, selectordinal, select, number, date and time">'.
+      Type 'string' is not assignable to type 'Hint<"\"spellout\" is no kind of a value. There are plural, selectordinal, select, number, date and time">'.
+  a currency needs its code
+    TS2345 Argument of type '"{count, number, currency}"' is not assignable to parameter of type '"{count, number, currency}" & Hint<"\"currency\" is no style of a number here, only percent is. Use format.number and hand the words in as a value">'.
+      Type 'string' is not assignable to type 'Hint<"\"currency\" is no style of a number here, only percent is. Use format.number and hand the words in as a value">'.
+  there is no such style
+    TS2345 Argument of type '"{at, date, tiny}"' is not assignable to parameter of type '"{at, date, tiny}" & Hint<"\"tiny\" is no style of a date. There are short, medium, long, full and ::yMMMd">'.
+      Type 'string' is not assignable to type 'Hint<"\"tiny\" is no style of a date. There are short, medium, long, full and ::yMMMd">'.
+  the tag stays open
+    TS2345 Argument of type '"<b>x"' is not assignable to parameter of type '"<b>x" & Hint<"<b> is never closed. To show it, pass it as a value">'.
+      Type 'string' is not assignable to type 'Hint<"<b> is never closed. To show it, pass it as a value">'.
+  the tag closes nothing
+    TS2345 Argument of type '"x</b>"' is not assignable to parameter of type '"x</b>" & Hint<"</b> closes nothing that is open there. To show it, pass it as a value">'.
+      Type 'string' is not assignable to type 'Hint<"</b> closes nothing that is open there. To show it, pass it as a value">'.
+  the tags cross
+    TS2345 Argument of type '"<b><i>x</b></i>"' is not assignable to parameter of type '"<b><i>x</b></i>" & Hint<"</b> closes nothing that is open there. To show it, pass it as a value">'.
+      Type 'string' is not assignable to type 'Hint<"</b> closes nothing that is open there. To show it, pass it as a value">'.
+  one name for two things
+    TS2345 Argument of type '"<b>{b}</b>"' is not assignable to parameter of type '"<b>{b}</b>" & Hint<"\"b\" is a value and a tag. Give one of them another name">'.
+      Type 'string' is not assignable to type 'Hint<"\"b\" is a value and a tag. Give one of them another name">'.
+  a meaning that is put together cannot be found
+    TS2345 Argument of type 'string' is not assignable to parameter of type 'string & Hint<"Write it out here, or gloss extract does not find it">'.
+      Type 'string' is not assignable to type 'Hint<"Write it out here, or gloss extract does not find it">'.

@@ -1,0 +1,35 @@
+src/contracts/createGlossReact.contracts.tsx
+  a text of this library has a key
+    TS2554 Expected 2-3 arguments, but got 1.
+  the value is forgotten
+    TS2345 Argument of type '"Cart of {{name}}"' is not assignable to parameter of type '"Cart of {{name}}" & Hint<"This text needs {name}. Pass it with the values, after the text">'.
+      Type 'string' is not assignable to type 'Hint<"This text needs {name}. Pass it with the values, after the text">'.
+  a language of the app, and not of this library
+    TS2345 Argument of type '"uk"' is not assignable to parameter of type '"en" | "fr"'.
+  the Gloss of the app has other texts and other languages
+    TS2322 Type 'Gloss<"icu", Map<string, I18n>, "en", { readonly uk: () => Promise<{ "Hello {name}": string; "Read the < ... ing; Settings: string; }>; readonly ar: {}; }, false>' is not assignable to type 'Source<"i18next", true, "en" | "fr">'.
+      Type '"icu"' is not assignable to type '"i18next"'.
+  nobody said which Gloss
+    TS2322 Type 'Gloss<"icu", Map<string, I18n>, "en", { readonly uk: () => Promise<{ "Hello {name}": string; "Read the < ... type 'Source<Syntax, false, string> & Hint<"The hooks do not know your Gloss. Write createGlossReact<typeof gloss>()">'.
+      Type 'string' is not assignable to type '"ar" | "en" | "uk"'.
+  it is a function that opens one
+    TS2322 Type 'Gloss<"icu", Map<string, I18n>, "en", { readonly uk: () => Promise<{ "Hello {name}": string; "Read the < ... type 'Source<Syntax, false, string> & Hint<"The hooks do not know your Gloss. Write createGlossReact<typeof gloss>()">'.
+      Type 'string' is not assignable to type '"ar" | "en" | "uk"'.
+  this library writes ICU without keys
+    TS2322 Type 'Gloss<"i18next", i18n, "en", { readonly fr: {}; }, true>' is not assignable to type 'Source<"icu", false, "ar" | "en" | "uk">'.
+      Type '"i18next"' is not assignable to type '"icu"'.
+src/contracts/hooks.contracts.tsx
+  a text with a tag is no string in React
+    TS2322 Type 'ReactNode' is not assignable to type 'string'.
+      Type 'undefined' is not assignable to type 'string'.
+  no such language
+    TS2345 Argument of type '"fr"' is not assignable to parameter of type '"ar" | "en" | "uk"'.
+  the hooks expect a text, and this one takes a key first
+    TS2322 Type 'Gloss<"icu", Map<string, I18n>, "en", { readonly uk: {}; readonly ar: {}; }, true>' is not assignable to type 'RegisteredSource'.
+      Property 'as' is missing in type 'TranslateKey<"icu", string>' but required in type '{ <const Text extends str ...  Literal<Meaning>, text: Text & WithValues<"icu", Text>, values: Needs<"icu", Text, string>): Said<Text, string>; }; }'.
+  the texts of the app are written for ICU
+    TS2322 Type 'Gloss<"i18next", i18n, "en", { readonly uk: {}; readonly ar: {}; }, false>' is not assignable to type 'RegisteredSource'.
+      Type '"i18next"' is not assignable to type '"icu"'.
+  the settings could choose Arabic, and nobody has it
+    TS2322 Type 'Gloss<"icu", Map<string, I18n>, "en", { readonly uk: {}; }, false>' is not assignable to type 'RegisteredSource'.
+      Type '"ar"' is not assignable to type '"en" | "uk"'.
