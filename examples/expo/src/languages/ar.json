@@ -1,0 +1,15 @@
+{
+  "Everything is here": "كل شيء هنا",
+  "Hello {name}": "مرحبا {name}",
+  "It costs {price}": "السعر {price}",
+  "One moment": "لحظة واحدة",
+  "Open [verb]": "افتح",
+  "Read the <link>terms</link>": "اقرأ <link>الشروط</link>",
+  "Settings": "الإعدادات",
+  "The words did not come": "لم تصل الكلمات",
+  "Yesterday was {day}": "كان أمس {day}",
+  "You ordered {when}": "طلبت {when}",
+  "Your language: {language}": "لغتك: {language}",
+  "{count, plural, one {# apple} other {# apples}} in the basket": "{count, plural, zero {لا تفاح} one {تفاحة واحدة} two {تفاحتان} few {# تفاحات} many {# تفاحة} other {# تفاحة}} في السلة",
+  "{people} are here": "{people} هنا"
+}

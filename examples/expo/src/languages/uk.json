@@ -1,0 +1,15 @@
+{
+  "Everything is here": "Усе на місці",
+  "Hello {name}": "Привіт, {name}",
+  "It costs {price}": "Це коштує {price}",
+  "One moment": "Хвилинку",
+  "Open [verb]": "Відчинити",
+  "Read the <link>terms</link>": "Прочитайте <link>умови</link>",
+  "Settings": "Налаштування",
+  "The words did not come": "Слова не прийшли",
+  "Yesterday was {day}": "Учора було {day}",
+  "You ordered {when}": "Ви замовили {when}",
+  "Your language: {language}": "Ваша мова: {language}",
+  "{count, plural, one {# apple} other {# apples}} in the basket": "{count, plural, one {# яблуко} few {# яблука} many {# яблук} other {# яблука}} в кошику",
+  "{people} are here": "Тут {people}"
+}

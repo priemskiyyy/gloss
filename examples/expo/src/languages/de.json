@@ -1,0 +1,15 @@
+{
+  "Everything is here": "Alles ist da",
+  "Hello {name}": "Hallo {name}",
+  "It costs {price}": "Es kostet {price}",
+  "One moment": "Einen Moment",
+  "Open [verb]": "Öffnen",
+  "Read the <link>terms</link>": "Lies die <link>Bedingungen</link>",
+  "Settings": "Einstellungen",
+  "The words did not come": "Die Wörter kamen nicht",
+  "Yesterday was {day}": "Gestern war {day}",
+  "You ordered {when}": "Du hast {when} bestellt",
+  "Your language: {language}": "Deine Sprache: {language}",
+  "{count, plural, one {# apple} other {# apples}} in the basket": "{count, plural, one {# Apfel} other {# Äpfel}} im Korb",
+  "{people} are here": "{people} sind hier"
+}

@@ -1,0 +1,26 @@
+{
+  "en": {
+    "en": "English",
+    "ar": "الإنجليزية",
+    "de": "Englisch",
+    "uk": "Англійська"
+  },
+  "ar": {
+    "en": "Arabic",
+    "ar": "العربية",
+    "de": "Arabisch",
+    "uk": "Арабська"
+  },
+  "de": {
+    "en": "German",
+    "ar": "الألمانية",
+    "de": "Deutsch",
+    "uk": "Німецька"
+  },
+  "uk": {
+    "en": "Ukrainian",
+    "ar": "الأوكرانية",
+    "de": "Ukrainisch",
+    "uk": "Українська"
+  }
+}

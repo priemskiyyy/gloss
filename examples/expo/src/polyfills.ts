@@ -1,0 +1,20 @@
+// Each of these does nothing where the phone has a good one of its own.
+import "@formatjs/intl-locale/polyfill.js";
+import "@formatjs/intl-pluralrules/polyfill.js";
+import "@formatjs/intl-pluralrules/locale-data/ar.js";
+import "@formatjs/intl-pluralrules/locale-data/de.js";
+import "@formatjs/intl-pluralrules/locale-data/en.js";
+import "@formatjs/intl-pluralrules/locale-data/fr.js";
+import "@formatjs/intl-pluralrules/locale-data/uk.js";
+import "@formatjs/intl-relativetimeformat/polyfill.js";
+import "@formatjs/intl-relativetimeformat/locale-data/ar.js";
+import "@formatjs/intl-relativetimeformat/locale-data/de.js";
+import "@formatjs/intl-relativetimeformat/locale-data/en.js";
+import "@formatjs/intl-relativetimeformat/locale-data/fr.js";
+import "@formatjs/intl-relativetimeformat/locale-data/uk.js";
+import "@formatjs/intl-listformat/polyfill.js";
+import "@formatjs/intl-listformat/locale-data/ar.js";
+import "@formatjs/intl-listformat/locale-data/de.js";
+import "@formatjs/intl-listformat/locale-data/en.js";
+import "@formatjs/intl-listformat/locale-data/fr.js";
+import "@formatjs/intl-listformat/locale-data/uk.js";

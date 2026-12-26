@@ -1,0 +1,55 @@
+{
+  "Everything is here": {
+    "text": "Everything is here",
+    "at": ["components/LanguagePage.tsx"]
+  },
+  "Hello {name}": {
+    "text": "Hello {name}",
+    "at": ["components/TextsPage.tsx"]
+  },
+  "It costs {price}": {
+    "text": "It costs {price}",
+    "at": ["components/TextsPage.tsx"]
+  },
+  "One moment": {
+    "text": "One moment",
+    "at": ["components/LanguagePage.tsx"]
+  },
+  "Open [verb]": {
+    "text": "Open",
+    "note": "The verb on a button, and not the adjective.",
+    "at": ["components/TextsPage.tsx"]
+  },
+  "Read the <link>terms</link>": {
+    "text": "Read the <link>terms</link>",
+    "at": ["components/TextsPage.tsx"]
+  },
+  "Settings": {
+    "text": "Settings",
+    "at": ["components/LanguagePage.tsx"]
+  },
+  "The words did not come": {
+    "text": "The words did not come",
+    "at": ["components/LanguagePage.tsx"]
+  },
+  "Yesterday was {day}": {
+    "text": "Yesterday was {day}",
+    "at": ["components/TextsPage.tsx"]
+  },
+  "You ordered {when}": {
+    "text": "You ordered {when}",
+    "at": ["components/TextsPage.tsx"]
+  },
+  "Your language: {language}": {
+    "text": "Your language: {language}",
+    "at": ["components/LanguagePage.tsx"]
+  },
+  "{count, plural, one {# apple} other {# apples}} in the basket": {
+    "text": "{count, plural, one {# apple} other {# apples}} in the basket",
+    "at": ["components/TextsPage.tsx"]
+  },
+  "{people} are here": {
+    "text": "{people} are here",
+    "at": ["components/TextsPage.tsx"]
+  }
+}

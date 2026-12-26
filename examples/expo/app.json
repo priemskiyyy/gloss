@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Gloss",
+    "slug": "gloss-example",
+    "version": "0.1.0",
+    "platforms": ["ios", "android"],
+    "ios": { "bundleIdentifier": "dev.gloss.example" },
+    "android": { "package": "dev.gloss.example" },
+    "plugins": ["expo-localization"]
+  }
+}
