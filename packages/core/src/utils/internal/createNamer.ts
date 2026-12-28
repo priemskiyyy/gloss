@@ -20,7 +20,7 @@ export const createNamer = (
       tell(
         new GlossError({
           code: "device-lacks",
-          message: `this device cannot name "${id}" in "${inside}", so "${id}" is shown. Run "gloss extract", and pass languages.json as names.`,
+          message: `this device cannot name "${id}" in "${inside}". Run "gloss extract", and pass languages.json as names.`,
           language: id,
         }),
       );

@@ -26,7 +26,7 @@ const consumer = mkdtempSync(path.join(tmpdir(), "gloss-consumer-"));
 const CORE = "@priemskiyyy/gloss";
 
 // The most that Gloss may cost an app, in bytes. Raise it on purpose, not by accident.
-const LARGEST = { app: 7_600, lingui: 12_000 };
+const LARGEST = { app: 7_650, lingui: 12_000 };
 
 const run = (command, args, cwd = consumer) => {
   try {

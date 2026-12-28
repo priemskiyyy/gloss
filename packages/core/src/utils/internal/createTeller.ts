@@ -17,8 +17,8 @@ export const createTeller = (
 
     const { code, language, text, message } = error;
 
-    // A file that did not come may fail again, and that is news.
-    if (text !== null || code === "value-wrong") {
+    // A file that did not come may fail again, and that is news. What a phone lacks stays away.
+    if (text !== null || code === "value-wrong" || code === "device-lacks") {
       const name = JSON.stringify([code, language, text ?? message]);
 
       if (told.has(name)) {
