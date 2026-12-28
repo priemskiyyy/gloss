@@ -1,6 +1,6 @@
 {
   "name": "@priemskiyyy/gloss-i18next",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "i18next adapter for Gloss: texts as i18next writes them, and the catalogs that you have.",
   "type": "module",
   "license": "MIT",

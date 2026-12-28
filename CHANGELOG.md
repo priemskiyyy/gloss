@@ -2,9 +2,25 @@
 
 Every package has the same version. Seen on one iPhone and one Android phone. [What was checked](docs/verification.md).
 
-## @priemskiyyy/gloss 0.1.1 - Unreleased
+## @priemskiyyy/gloss 0.1.1 - 2026-12-29
 
 - A phone that cannot name a language shows its id, like "fr", and `onError` hears of it once, with the code `device-lacks`. Before, `name.own` and `name.local` threw while a list of languages was drawn, and one language without a name ended the app. Seen on a Samsung Galaxy A14 with Android 15.
+
+## @priemskiyyy/gloss-i18next 0.1.1 - 2026-12-29
+
+- No change of its own. It has the version of the others.
+
+## @priemskiyyy/gloss-lingui 0.1.1 - 2026-12-29
+
+- No change of its own. It has the version of the others.
+
+## @priemskiyyy/gloss-cli 0.1.1 - 2026-12-29
+
+- No change of its own. It has the version of the others.
+
+## @priemskiyyy/gloss-react 0.1.1 - 2026-12-29
+
+- No change of its own. It has the version of the others.
 
 ## @priemskiyyy/gloss 0.1.0 - 2026-12-28
 

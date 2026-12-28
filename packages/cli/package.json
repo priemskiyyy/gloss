@@ -1,6 +1,6 @@
 {
   "name": "@priemskiyyy/gloss-cli",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "The gloss command: extract reads the texts out of your code, check says every translation aloud, and translate asks your model for what is missing.",
   "type": "module",
   "license": "MIT",

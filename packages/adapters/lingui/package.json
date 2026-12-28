@@ -1,6 +1,6 @@
 {
   "name": "@priemskiyyy/gloss-lingui",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Lingui adapter for Gloss: texts as ICU writes them, with Lingui's parser and plural rules.",
   "type": "module",
   "license": "MIT",

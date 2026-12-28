@@ -1,6 +1,6 @@
 {
   "name": "@priemskiyyy/gloss",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Translations without keys and without a build plugin. The text in your code is the source, its values are typed from the text itself, and nobody ever sees code.",
   "type": "module",
   "license": "MIT",

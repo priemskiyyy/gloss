@@ -1,6 +1,6 @@
 {
   "name": "@priemskiyyy/gloss-react",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "React hooks for Gloss: the words, and the language for the settings, on the web, on phones and on a server.",
   "type": "module",
   "license": "MIT",
