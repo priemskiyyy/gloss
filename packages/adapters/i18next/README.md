@@ -2,7 +2,7 @@
 
 Texts for [Gloss](https://github.com/priemskiyyy/gloss#readme) as [i18next](https://www.i18next.com) writes them.
 
-> Not published yet, and not seen on a real phone. [What was checked](https://github.com/priemskiyyy/gloss/blob/main/docs/verification.md).
+> Not seen on a real phone. [What was checked](https://github.com/priemskiyyy/gloss/blob/main/docs/verification.md).
 
 ```ts
 import { Gloss } from "@priemskiyyy/gloss";

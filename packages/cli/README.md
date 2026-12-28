@@ -2,7 +2,7 @@
 
 The `gloss` command, for the texts of an app with [Gloss](https://github.com/priemskiyyy/gloss#readme).
 
-> Not published yet. [What was checked](https://github.com/priemskiyyy/gloss/blob/main/docs/verification.md).
+> [What was checked](https://github.com/priemskiyyy/gloss/blob/main/docs/verification.md).
 
 ```sh
 npm install --save-dev @priemskiyyy/gloss-cli

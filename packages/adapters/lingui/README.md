@@ -2,7 +2,7 @@
 
 Texts for [Gloss](https://github.com/priemskiyyy/gloss#readme) as ICU writes them, over [Lingui](https://lingui.dev). It takes only the core of Lingui, and neither its macro nor its command.
 
-> Not published yet, and not seen on a real phone. [What was checked](https://github.com/priemskiyyy/gloss/blob/main/docs/verification.md).
+> Not seen on a real phone. [What was checked](https://github.com/priemskiyyy/gloss/blob/main/docs/verification.md).
 
 ```ts
 import { Gloss } from "@priemskiyyy/gloss";

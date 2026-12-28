@@ -2,7 +2,7 @@
 
 The core of [Gloss](https://github.com/priemskiyyy/gloss#readme): translations without keys and without a build plugin. It depends on nothing, and touches neither `window` nor `document`.
 
-> Not published yet, and not seen on a real phone. [What was checked](https://github.com/priemskiyyy/gloss/blob/main/docs/verification.md).
+> Not seen on a real phone. [What was checked](https://github.com/priemskiyyy/gloss/blob/main/docs/verification.md).
 
 ```ts
 import { browser, Gloss } from "@priemskiyyy/gloss";

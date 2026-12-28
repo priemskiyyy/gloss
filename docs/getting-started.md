@@ -7,8 +7,6 @@ description: "From an empty app to a second language, step by step."
 
 You need TypeScript 6 or newer with `strict`, and Node 22.18 or newer for the command.
 
-> Nothing has been published yet. The names below are those of the first release.
-
 ## 1. Install
 
 ```sh
