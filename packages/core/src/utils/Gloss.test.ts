@@ -962,6 +962,26 @@ describe("the language", () => {
     expect(errors[0]?.message).toContain("gloss extract");
   });
 
+  test("an app that reads the missing name as it hears of it is not told again", () => {
+    vi.stubGlobal("Intl", {
+      PluralRules: Intl.PluralRules,
+      getCanonicalLocales: Intl.getCanonicalLocales,
+    });
+
+    let told = 0;
+
+    const { gloss } = createApp({
+      onError: () => {
+        told += 1;
+
+        return gloss.language.name.own;
+      },
+    });
+
+    expect(gloss.language.name.own).toBe("en");
+    expect(told).toBe(1);
+  });
+
   test("the direction", async () => {
     const { gloss } = createApp({ languages: { "ar-EG": {} } });
 

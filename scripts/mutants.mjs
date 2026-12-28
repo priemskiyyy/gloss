@@ -1488,6 +1488,12 @@ export const mutants = [
     after: ``,
   },
   {
+    name: "a name that a phone lacks is told again by whoever hears of it",
+    file: TELLER,
+    before: ` || code === "device-lacks"`,
+    after: ``,
+  },
+  {
     name: "a date in a translation is shown as a program writes it",
     file: `${LINGUI}/internal/checkMoments.ts`,
     before: `      values[name] instanceof Date ||
