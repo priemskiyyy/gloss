@@ -2,7 +2,7 @@
 
 The provider and the two hooks of [Gloss](https://github.com/priemskiyyy/gloss#readme), for React on the web and React Native.
 
-> Not seen on a real phone. [What was checked](https://github.com/priemskiyyy/gloss/blob/main/docs/verification.md).
+> Seen on one iPhone and one Android phone. [What was checked](https://github.com/priemskiyyy/gloss/blob/main/docs/verification.md).
 
 ```tsx
 import { Gloss } from "@priemskiyyy/gloss";

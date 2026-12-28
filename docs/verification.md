@@ -5,7 +5,7 @@ description: "What each check of Gloss proves, what it does not, and the list fo
 
 # What was checked
 
-Gloss runs over the real Lingui and the real i18next in all its tests. It ran in Chrome, Firefox and WebKit, the engine of Safari, and in Hermes, the engine of React Native, all of them on a computer with Linux. **Nobody has used Gloss on a real iPhone or Android phone, or in Safari itself.** No real model has translated anything with `gloss translate`: the tests answer in its place.
+Gloss runs over the real Lingui and the real i18next in all its tests. It ran in Chrome, Firefox and WebKit, the engine of Safari, and in Hermes, the engine of React Native, all of them on a computer with Linux. Its example app also ran on [an iPhone and an Android phone](#the-list-for-real-phones). **Nobody has used Gloss in Safari itself, or in an app that people use.** No real model has translated anything with `gloss translate`: the tests answer in its place.
 
 ## What each check proves
 
@@ -28,17 +28,22 @@ Gloss runs over the real Lingui and the real i18next in all its tests. It ran in
 
 ## The list for real phones
 
-[An app for this](https://github.com/priemskiyyy/gloss/tree/main/examples/expo) has every kind of text and writes down what happens. [What to tap](https://github.com/priemskiyyy/gloss/blob/main/examples/expo/README.md#what-to-tap) says each step, and what is right. Go through it before the first release, once on an iPhone and once on an Android phone:
+[An app for this](https://github.com/priemskiyyy/gloss/tree/main/examples/expo) has every kind of text and writes down what happens. [What to tap](https://github.com/priemskiyyy/gloss/blob/main/examples/expo/README.md#what-to-tap) says each step, and what is right. Go through it before a release, once on an iPhone and once on an Android phone:
 
-| What                 | Look for                                                                                       | Seen |
-| -------------------- | ---------------------------------------------------------------------------------------------- | ---- |
-| Plurals              | `1 яблуко`, `2 яблука`, `5 яблук`, `21 яблуко`                                                 | no   |
-| What the phone lacks | The table on [Phones](phones.md#what-the-engine-lacks) is right for this version of the system | no   |
-| A switch             | All words change in one moment                                                                 | no   |
-| From right to left   | Arabic begins on the right without a restart                                                   | no   |
-| A broken language    | English instead of French, and no brace anywhere                                               | no   |
-| Flight mode          | The language stays, and the next try works                                                     | no   |
-| A restart            | It begins in the language that was chosen                                                      | no   |
-| 4,000 texts          | The three times, in a release build                                                            | no   |
+| What                 | Look for                                                                                     | iPhone 12 Pro, iOS 18.3 | Galaxy A14, Android 15 |
+| -------------------- | -------------------------------------------------------------------------------------------- | ----------------------- | ---------------------- |
+| Plurals              | `1 яблуко`, `2 яблука`, `5 яблук`, `21 яблуко`                                               | yes                     | yes                    |
+| A switch             | All words change in one moment                                                               | yes                     | yes                    |
+| Two quick taps       | The last one wins                                                                            | yes                     | yes                    |
+| From right to left   | Arabic begins on the right without a restart                                                 | yes                     | yes                    |
+| A broken language    | English instead of French, and no brace anywhere but in the name                             | yes                     | yes                    |
+| Flight mode          | The language stays, and the next try works                                                   | not tried               | yes                    |
+| A restart            | It begins in the language that was chosen                                                    | yes                     | yes                    |
+| 4,000 texts          | To switch, to say all, and to say them again                                                 | 14 ms, 141 ms, 55 ms    | 18 ms, 682 ms, 362 ms  |
+| What the phone lacks | The app names `PluralRules`, `RelativeTimeFormat`, `ListFormat`, `DisplayNames` and `Locale` | yes                     | yes                    |
+
+Seen on 28 December 2026, in release builds with the polyfills. One thing went wrong: a language that the polyfills cannot name crashed the page with the choices. [The changelog](https://github.com/priemskiyyy/gloss/blob/main/CHANGELOG.md) has the fix, and the Galaxy shows the page with it.
+
+In an Arabic sentence a value with Latin letters, such as a list of names, takes the direction of its letters. Gloss does not isolate it.
 
 The same with `hermes-intl` instead of the polyfills, in a development build, is open too.

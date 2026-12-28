@@ -1,6 +1,6 @@
 # The app for a real phone
 
-It shows every kind of text in five languages, breaks one of them on purpose, and writes down what happens. **Nobody has run it on a phone yet.** Metro bundles it and Hermes compiles it in `pnpm test:metro`, and its tests pass with React Native's renderer.
+It shows every kind of text in five languages, breaks one of them on purpose, and writes down what happens. It ran on an iPhone 12 Pro and a Samsung Galaxy A14: [what was seen there](../../docs/verification.md#the-list-for-real-phones). Metro bundles it and Hermes compiles it in `pnpm test:metro`, and its tests pass with React Native's renderer.
 
 ```sh
 pnpm install
