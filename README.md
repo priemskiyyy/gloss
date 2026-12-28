@@ -2,7 +2,7 @@
 
 **Translations for React, React Native and servers, without keys and without a build plugin.** You write the text where you use it. The types, the files for translators and the check in CI follow from it.
 
-> It runs in Node, in Chrome, Firefox and WebKit, and in Hermes, the engine of React Native. **Nobody has seen it on a real phone or in Safari itself.** [What was checked, and what was not](docs/verification.md).
+> It runs in Node, in Chrome, Firefox and WebKit, and in Hermes, the engine of React Native. It ran on an iPhone 12 Pro and a Samsung Galaxy A14. **Nobody has seen it in Safari itself.** [What was checked, and what was not](docs/verification.md).
 
 ```tsx
 import { useGloss } from "@priemskiyyy/gloss-react";

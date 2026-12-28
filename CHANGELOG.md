@@ -1,6 +1,6 @@
 # Changelog
 
-Every package has the same version. Nobody has seen it on a real phone. [What was checked](docs/verification.md).
+Every package has the same version. Seen on one iPhone and one Android phone. [What was checked](docs/verification.md).
 
 ## @priemskiyyy/gloss 0.1.1 - Unreleased
 

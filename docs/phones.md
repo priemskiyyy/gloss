@@ -5,7 +5,7 @@ description: "What React Native lacks, and the few lines that bring it."
 
 # Phones
 
-> Metro bundles the [example app](https://github.com/priemskiyyy/gloss/tree/main/examples/expo), and Gloss says the same words in Hermes as in Node. **Nobody has run it on a real phone yet.** [The list for whoever does](verification.md#the-list-for-real-phones).
+> Metro bundles the [example app](https://github.com/priemskiyyy/gloss/tree/main/examples/expo), and Gloss says the same words in Hermes as in Node. It ran on an iPhone 12 Pro and a Samsung Galaxy A14: [what was seen there](verification.md#the-list-for-real-phones).
 
 The components are the same as [on the web](react.md). Only three things are different: what the engine lacks, where the choice is kept, and who says what the phone is set to.
 
