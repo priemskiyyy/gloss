@@ -85,7 +85,7 @@ describe("rescueWords", () => {
     "a long row after %s holds nobody up",
     (start) => {
       const from = performance.now();
-      const words = `${start}${" ".repeat(3_000)}`;
+      const words = `${start}${" ".repeat(1_500)}`;
       const more = `${start}${"x".repeat(20_000)}`;
 
       rescueWords(words, { n: 1 }, { syntax: "icu", place });

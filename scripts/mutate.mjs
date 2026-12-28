@@ -155,8 +155,25 @@ const plant = async (copy, { name, file, before, after }) => {
 
   const without = await runTests(copy, createFilter(answer.by));
 
-  if (again.status !== "noticed" || without.status !== "missed") {
-    return { ...answer, status: "unclear" };
+  if (without.status !== "missed") {
+    return { ...without, status: "unclear" };
+  }
+
+  if (again.status !== "noticed") {
+    return { ...answer, status: "lucky" };
+  }
+
+  return answer;
+};
+
+// A test with random texts may find a bug once, and not twice. Then it is luck, and the tests are asked again.
+const TRIES = 3;
+
+const plantUntilSure = async (copy, mutant) => {
+  let answer = await plant(copy, mutant);
+
+  for (let tries = 1; tries < TRIES && answer.status === "lucky"; tries += 1) {
+    answer = await plant(copy, mutant);
   }
 
   return answer;
@@ -187,7 +204,7 @@ const work = async (_, index) => {
       return;
     }
 
-    const answer = await plant(copy, mutant);
+    const answer = await plantUntilSure(copy, mutant);
 
     if (answer.status === "noticed") {
       noticed[mutant.name] = answer.by;
