@@ -34,7 +34,7 @@ Import them before anything else, in the file where the app begins.
 | `ListFormat`         | `format.list`                          |
 | `DisplayNames`       | nobody, when you pass `names`          |
 
-What is missing is told by a `GlossError` with the code `device-lacks`, at the first use.
+What is missing is told by a `GlossError` with the code `device-lacks`, at the first use. `format.relative` and `format.list` throw it. A name does not: `onError` hears of it, and the id of the language is shown, like "fr".
 
 ## The Gloss of a phone
 

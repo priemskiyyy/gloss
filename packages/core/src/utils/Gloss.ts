@@ -89,7 +89,7 @@ export class Gloss<
     this.#tell = createTeller(options.onError);
     this.#session = adapter.open({ source });
     this.#keeper = createKeeper(options.storage, this.#tell);
-    this.#name = createNamer(options.names);
+    this.#name = createNamer(options.names, this.#tell);
     this.#catalogs = createCatalogs({
       source,
       languages,

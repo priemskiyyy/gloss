@@ -2,6 +2,10 @@
 
 Every package has the same version. Nobody has seen it on a real phone. [What was checked](docs/verification.md).
 
+## @priemskiyyy/gloss 0.1.1 - Unreleased
+
+- A phone that cannot name a language shows its id, like "fr", and `onError` hears of it once, with the code `device-lacks`. Before, `name.own` and `name.local` threw while a list of languages was drawn, and one language without a name ended the app. Seen on a Samsung Galaxy A14 with Android 15.
+
 ## @priemskiyyy/gloss 0.1.0 - 2026-12-28
 
 - `Gloss`: a `t` that knows from the text itself which values and tags it needs, `format`, `language` with `set`, and `in` for one page of a server.

@@ -941,17 +941,25 @@ describe("the language", () => {
     expect(gloss.language.name.local).toBe("Українська");
   });
 
-  test("a phone reads the names from the file, and says so without it", () => {
+  test("a phone reads the names from the file, and tells once of a name that is not in it", () => {
     vi.stubGlobal("Intl", {
       PluralRules: Intl.PluralRules,
       getCanonicalLocales: Intl.getCanonicalLocales,
     });
 
     const names = { uk: { en: "Ukrainian", uk: "Українська" } };
-    const [, second] = createApp({ names }).gloss.language.all;
+    const { gloss, errors } = createApp({ names });
+    const [first, second] = gloss.language.all;
 
     expect(second?.name.local).toBe("Ukrainian");
-    expect(() => createApp().gloss.language.name.own).toThrow("gloss extract");
+    expect(errors).toEqual([]);
+
+    // A list of languages is drawn again and again, and one name must not end the app.
+    expect(first?.name.own).toBe("en");
+    expect(gloss.language.name.own).toBe("en");
+    expect(errors).toHaveLength(1);
+    expect(errors[0]).toMatchObject({ code: "device-lacks", language: "en" });
+    expect(errors[0]?.message).toContain("gloss extract");
   });
 
   test("the direction", async () => {
