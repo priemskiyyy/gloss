@@ -5,7 +5,7 @@ metadata:
   purpose: "Teach how to write a text where it is used, so that the compiler, the command and a translator understand it, and which command to run afterwards."
   type: core
   library: "@priemskiyyy/gloss"
-  library_version: "0.1.0"
+  library_version: "0.1.1"
 sources:
   - src/types/Translate.ts
   - src/types/GlossOptions.ts
