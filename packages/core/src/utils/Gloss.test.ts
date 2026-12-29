@@ -250,6 +250,17 @@ describe("nobody ever sees code", () => {
     expect(t("Hello {name}", { name: "\uFDD0<b>\uFDD1" })).toBe("Hello <b>");
   });
 
+  test("a translation cannot bring the marks of Gloss either", async () => {
+    const { gloss, say } = createApp({
+      languages: { uk: { Open: "\uFDD0Відчинено\uFDD1" } },
+    });
+
+    const { t } = await gloss.in("uk");
+
+    expect(t("Open")).toBe("Open");
+    expect(say()).toEqual(["text-broken uk Open"]);
+  });
+
   test.each([
     undefined,
     null,
