@@ -30,7 +30,7 @@ Leave out `name`, and it does not compile: _This text needs {name}. Pass it with
 
 ## Start
 
-Once it is published:
+Install it:
 
 ```sh
 pnpm add @priemskiyyy/gloss @priemskiyyy/gloss-react @priemskiyyy/gloss-lingui @lingui/core @lingui/message-utils
